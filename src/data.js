@@ -74,6 +74,11 @@ const PLANTS = [
     image: "🪴",
     name: "Potted Plant",
   },
+  {
+    id: 16,
+    image: "🍃",
+    name: "Mary Jane",
+  },
 ];
 
-export default PLANTS;
+export const PLANTS;
